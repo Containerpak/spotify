@@ -4,7 +4,7 @@
   "name": "Spotify",
   "description": "Listen to music and podcasts with Spotify.",
   "version": "1.2.95.453.g0eeebbed",
-  "image": "ghcr.io/containerpak/spotify@sha256:493751257c84768fe729447bf0d368bf4086d817e34388c533a7f38344fdfa67",
+  "image": "ghcr.io/containerpak/spotify@sha256:81ae9be86ed2f83fa3c1cde721012369cff713931591cccfd5b304275ed43b0f",
   "runtime_sources": [
     {
       "name": "spotify-client_1.2.95.453.g0eeebbed_amd64.deb",
